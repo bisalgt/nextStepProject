@@ -188,6 +188,11 @@
                                             <li>
                                                 <a href="content/contactus.html"><span>Contact us</span></a>
                                             </li>
+                                            {% if request.user.is_superuser %}
+                                                <li>
+                                                    <a href="/next-step-admin/"><span>Admin Panel</span></a>
+                                                </li>                                            
+                                            {% endif %}
                                         </ul>
                                     </nav>
                                     <a class="responsive-menu-toggle" href="#"><i class="icon-menu-fine"></i></a>
