@@ -1,11 +1,11 @@
 from django.urls import path
 
-from .views import courses, home, CourseDetailView
+from .views import CourseHomeView, CourseDetailView, CourseListView
 
 
 
 urlpatterns = [
-    path('', home, name='home'),
-    path('courses/', courses, name='courses'),
-    path('course_detail/<int:id>/', CourseDetailView.as_view(), name='course_detail'),
+    path('', CourseHomeView.as_view(), name='home'),
+    path('courses/', CourseListView.as_view(), name='courses'),
+    path('course-detail/<int:id>/<slug:slug>/', CourseDetailView.as_view(), name='course_detail'),
 ]

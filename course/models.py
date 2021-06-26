@@ -1,4 +1,5 @@
 from django.db import models
+from django.urls import reverse
 
 from datetime import timedelta
 
@@ -8,9 +9,15 @@ class Course(models.Model):
     duration = models.DurationField(default=timedelta(weeks=8))
     charge = models.IntegerField(default=8000)
     image = models.ImageField()
+    forms = models.URLField(null=True, blank=True)
+    slug = models.SlugField(null=True, blank=True)
 
     def __str__(self):
         return self.title
+    
+    def get_absolute_url(self):
+        return reverse("course_detail", kwargs={"pk": self.pk, "slug": self.slug})
+    
 
 
 class Chapter(models.Model):

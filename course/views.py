@@ -4,13 +4,6 @@ from django.views import View
 
 from .models import Course
 
-def home(request):
-    return render(request, 'home.html')
-
-
-def courses(request):
-    return render(request, 'courses.html')
-
 
 class CourseDetailView(View):
 
@@ -18,7 +11,27 @@ class CourseDetailView(View):
 
     def get(self, request, *args, **kwargs):
         id = kwargs['id']
-        course = Course.objects.get(id=id)
+        slug = kwargs['slug']
+        print(id, slug)
+        course = Course.objects.filter(id=id).get(slug=slug)
         return render(request, self.template_name, {'course': course})
     
+
+class CourseHomeView(View):
+
+    template_name = 'home.html'
+
+    def get(self, request, *args, **kwargs):
+        courses = Course.objects.all()[:8]
+        return render(request, self.template_name, {'courses': courses})
+
+
+class CourseListView(View):
+
+    template_name = 'courses.html'
+
+    def get(self, request, *args, **kwargs):
+        courses = Course.objects.all()
+        return render(request, self.template_name, {'courses': courses})
+
 
