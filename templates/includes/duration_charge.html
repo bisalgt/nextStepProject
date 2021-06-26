@@ -1,61 +1,65 @@
-            <div class="section mcb-section dark  " style="padding-top:50px; padding-bottom:30px; background-color:#31bf34">
-                <div class="section_wrapper mcb-section-inner">
-                    <div class="wrap mcb-wrap one  column-margin-20px valign-top clearfix">
-                        <div class="mcb-wrap-inner">
-                            <div class="column mcb-column one-fourth column_list ">
-                                <div class="list_item lists_1 clearfix">
-                                    <div class="list_left list_icon">
-                                        <i class="icon-calendar"></i>
-                                    </div>
-                                    <div class="list_right">
-                                        <h4>Course Duration</h4>
-                                        <div class="desc">
-                                            {{ course.duration.days }} Days<br>
-                                            5 days per week
-                                        </div>
-                                    </div>
-                                </div>
+{% load days_converter %}
+
+
+
+<div class="section mcb-section dark  " style="padding-top:50px; padding-bottom:30px; background-color:#31bf34">
+    <div class="section_wrapper mcb-section-inner">
+        <div class="wrap mcb-wrap one  column-margin-20px valign-top clearfix">
+            <div class="mcb-wrap-inner">
+                <div class="column mcb-column one-fourth column_list ">
+                    <div class="list_item lists_1 clearfix">
+                        <div class="list_left list_icon">
+                            <i class="icon-calendar"></i>
+                        </div>
+                        <div class="list_right">
+                            <h4>Course Duration</h4>
+                            <div class="desc">
+                                {{ course.duration.days| days_to_months }} Months<br>
+                                5 days per week
                             </div>
-                            <div class="column mcb-column one-fourth column_list ">
-                                <div class="list_item lists_1 clearfix">
-                                    <div class="list_left list_icon">
-                                        <i class="fa fa-money"></i>
-                                    </div>
-                                    <div class="list_right">
-                                        <h4>Course Fees</h4>
-                                        <div class="desc">
-                                            NRs. {{ course.charge }}
-                                        </div>
-                                    </div>
-                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="column mcb-column one-fourth column_list ">
+                    <div class="list_item lists_1 clearfix">
+                        <div class="list_left list_icon">
+                            <i class="fa fa-money"></i>
+                        </div>
+                        <div class="list_right">
+                            <h4>Course Fees</h4>
+                            <div class="desc">
+                                NRs. {{ course.charge }}
                             </div>
-                            <div class="column mcb-column one-fourth column_list ">
-                                <div class="list_item lists_1 clearfix">
-                                    <div class="list_left list_icon">
-                                        <i class="icon-phone"></i>
-                                    </div>
-                                    <div class="list_right">
-                                        <h4>Phone Number</h4>
-                                        <div class="desc">
-                                            +977 9851320248
-                                        </div>
-                                    </div>
-                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="column mcb-column one-fourth column_list ">
+                    <div class="list_item lists_1 clearfix">
+                        <div class="list_left list_icon">
+                            <i class="icon-phone"></i>
+                        </div>
+                        <div class="list_right">
+                            <h4>Phone Number</h4>
+                            <div class="desc">
+                                +977 9851320248
                             </div>
-                            <div class="column mcb-column one-fourth column_list ">
-                                <div class="list_item lists_1 clearfix">
-                                    <div class="list_left list_icon">
-                                        <i class="icon-mail"></i>
-                                    </div>
-                                    <div class="list_right">
-                                        <h4>E-mail</h4>
-                                        <div class="desc">
-                                            infotech.nextstep@<br>gmail.com
-                                        </div>
-                                    </div>
-                                </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="column mcb-column one-fourth column_list ">
+                    <div class="list_item lists_1 clearfix">
+                        <div class="list_left list_icon">
+                            <i class="icon-mail"></i>
+                        </div>
+                        <div class="list_right">
+                            <h4>E-mail</h4>
+                            <div class="desc">
+                                infotech.nextstep@<br>gmail.com
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+        </div>
+    </div>
+</div>
