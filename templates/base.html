@@ -54,8 +54,9 @@
     /></noscript>
     <!-- End Facebook Pixel Code -->
 </head>
-
+{% block body %}
 <body class="home template-slider color-custom style-simple button-flat layout-full-width no-content-padding no-shadows header-classic minimalist-header-no sticky-header sticky-tb-color ab-hide subheader-both-center menu-link-color menuo-no-borders menuo-right mm-vertical mobile-tb-center mobile-side-slide mobile-mini-mr-ll be-178">
+{% endblock body %}
     <div id="Wrapper">
         <div id="Header_wrapper">
             <header id="Header">
@@ -79,7 +80,7 @@
                                                 <a href="{% url 'courses' %}"><span>Courses</span></a>
                                             </li>
                                             <li>
-                                                <a href="content/contactus.html"><span>Contact us</span></a>
+                                                <a href="{% url 'contact_us' %}"><span>Contact us</span></a>
                                             </li>
                                             {% if request.user.is_superuser %}
                                                 <li>

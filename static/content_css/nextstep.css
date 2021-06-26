@@ -14,7 +14,7 @@
 	border-color: rgba(37, 176, 41, 1);
 }
 #Subheader {
-	background-image: url(../images/home_nextstep_subheader.png);
+	background-image: url('/static/content_images/home_nextstep_subheader.png');
 	background-repeat: no-repeat;
 	background-position: center bottom
 }

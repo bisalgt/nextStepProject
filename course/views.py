@@ -35,3 +35,9 @@ class CourseListView(View):
         return render(request, self.template_name, {'courses': courses})
 
 
+class ContactUsView(View):
+    
+    template_name = 'contactus.html'
+
+    def get(self, request, *args, **kwargs):
+        return render(request, self.template_name)
