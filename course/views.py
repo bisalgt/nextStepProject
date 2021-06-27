@@ -1,8 +1,8 @@
-from django.http import request
+from django.http import request, JsonResponse
 from django.shortcuts import redirect, render
 from django.views import View
 
-from .models import Course
+from .models import Chapter, Course
 from .forms import CourseForm, ChapterForm, SubChapterForm
 
 
@@ -81,11 +81,14 @@ class SubChapterCreateView(View):
     template_name = 'add_form.html'
 
     def get(self, request, *args, **kwargs):
-        print(args, kwargs, request.GET)
-        course_id = request.GET.get('course_id')
-        print(course_id )
         form0 = ChapterForm()
-        form = SubChapterForm(course_id=course_id)
+        form = SubChapterForm()
+        if request.is_ajax():
+            print("Ajaxeddd")
+            course_id = request.GET.get('course_id')
+            chapter = list(Chapter.objects.filter(course__id=course_id).values_list('id','title'))
+            print(chapter)
+            return JsonResponse(dict(chapter=chapter))
         return render(request, self.template_name, {'form': form, 'form0': form0})
     
     def post(self, request, *args, **kwargs):

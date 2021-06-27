@@ -76,6 +76,9 @@
     <script>
     $(document).ready(function(){
         console.log("loadedd")
+        $('#id_course').value = '';
+        $('#id_chapter').value = '';
+        $("#id_chapter").empty();
         $('#id_course').change(function(){
             console.log("Hey its clicked or changed", $('#id_course').val())
             if ($('#id_course').val() != ''){
@@ -85,8 +88,15 @@
                     url: '/create-subchapter/',
                     data:{'course_id': $('#id_course').val()}
                 })
-                .done(function(){
+                .done(function(data){
                     console.log("done")
+                    console.log(data.chapter)
+                    $("#id_chapter").empty();
+                    $('#id_chapter').append($("<option></option>").attr("value",'').text('------'));
+                    for(let i=0;i<data.chapter.length; i++){
+                        $('#id_chapter').append($("<option></option>").attr("value",data.chapter[i][0]).text(data.chapter[i][1]));
+                    }
+
                 })
                 .fail(function(e){
                     console.log(e, 'request failed')
