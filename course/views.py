@@ -1,8 +1,9 @@
 from django.http import request
-from django.shortcuts import render
+from django.shortcuts import redirect, render
 from django.views import View
 
 from .models import Course
+from .forms import CourseForm, ChapterForm, SubChapterForm
 
 
 class CourseDetailView(View):
@@ -41,3 +42,56 @@ class ContactUsView(View):
 
     def get(self, request, *args, **kwargs):
         return render(request, self.template_name)
+
+
+class CourseCreateView(View):
+
+    template_name = 'add_form.html'
+
+    def get(self, request, *args, **kwargs):
+        form = CourseForm()
+        return render(request, self.template_name, {'form': form})
+    
+    def post(self, request, *args, **kwargs):
+        form = CourseForm(request.POST, request.FILES)
+        if form.is_valid():
+            form.save()
+            return redirect('courses')
+        return render(request, self.template_name, {'form': form})
+
+
+class ChapterCreateView(View):
+
+    template_name = 'add_form.html'
+
+    def get(self, request, *args, **kwargs):
+        form = ChapterForm()
+        return render(request, self.template_name, {'form': form})
+    
+    def post(self, request, *args, **kwargs):
+        form = ChapterForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect('courses')
+        return render(request, self.template_name, {'form': form})
+
+
+class SubChapterCreateView(View):
+
+    template_name = 'add_form.html'
+
+    def get(self, request, *args, **kwargs):
+        print(args, kwargs, request.GET)
+        course_id = request.GET.get('course_id')
+        print(course_id )
+        form0 = ChapterForm()
+        form = SubChapterForm(course_id=course_id)
+        return render(request, self.template_name, {'form': form, 'form0': form0})
+    
+    def post(self, request, *args, **kwargs):
+        print(kwargs, args)
+        form = SubChapterForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect('courses')
+        return render(request, self.template_name, {'form': form})

@@ -655,7 +655,7 @@ body.nice-scroll:not(.layout-boxed) {
     left: 0;
     bottom: -3px;
     z-index: 1;
-    background: url(../images/box_shadow.png) repeat-x left top;
+    background: url(/static/global_images/images/box_shadow.png) repeat-x left top;
 }
 
 #Sliding-top .widgets_wrapper {
@@ -1714,7 +1714,7 @@ body.minimalist-header.header-below:not(.template-slider) #Header {
     z-index: 205;
     margin: 0;
     display: none;
-    background-image: url(../images/box_shadow.png);
+    background-image: url(/static/global_images/box_shadow.png);
     background-repeat: repeat-x;
     background-position: left top;
 }
@@ -2463,7 +2463,7 @@ body.header-stack:not(.template-slider) #Header {
     left: 0;
     bottom: -3px;
     z-index: 1;
-    background: url(../images/box_shadow.png) repeat-x left top;
+    background: url(/global_images/box_shadow.png) repeat-x left top;
 }
 
 #Subheader ul.woocommerce-breadcrumb li:last-child span {
