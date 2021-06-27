@@ -92,9 +92,15 @@ class SubChapterCreateView(View):
         return render(request, self.template_name, {'form': form, 'form0': form0})
     
     def post(self, request, *args, **kwargs):
-        print(kwargs, args)
-        form = SubChapterForm(request.POST)
+        print(kwargs, args, request.POST)
+        copied_query = request.POST.copy()
+        copied_query.pop('course')
+        print(copied_query)
+        form = SubChapterForm(copied_query)
+        print(form.is_valid(), form)
         if form.is_valid():
+            print(form.cleaned_data)
             form.save()
             return redirect('courses')
+        print(form.errors)
         return render(request, self.template_name, {'form': form})

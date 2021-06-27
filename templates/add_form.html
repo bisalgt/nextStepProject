@@ -76,9 +76,10 @@
     <script>
     $(document).ready(function(){
         console.log("loadedd")
-        $('#id_course').value = '';
-        $('#id_chapter').value = '';
+        $('#id_course').val('');
+        $('#id_title').val('');
         $("#id_chapter").empty();
+
         $('#id_course').change(function(){
             console.log("Hey its clicked or changed", $('#id_course').val())
             if ($('#id_course').val() != ''){

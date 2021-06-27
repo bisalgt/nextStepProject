@@ -21,12 +21,12 @@ class ChapterForm(forms.ModelForm):
 
 
 class SubChapterForm(forms.ModelForm):
-    def __init__(self,course_id=None,*args,**kwargs):
-        super ().__init__(*args,**kwargs)
-        # if course_id:
-        #     print('here')
-        #     self.fields['chapter'].queryset = Chapter.objects.filter(course__id=course_id)
-        #     print(self.fields['chapter'].queryset)
+    # def __init__(self,course_id=None,*args,**kwargs):
+    #     super ().__init__(*args,**kwargs)
+    #     # if course_id:
+    #     #     print('here')
+    #     #     self.fields['chapter'].queryset = Chapter.objects.filter(course__id=course_id)
+    #     #     print(self.fields['chapter'].queryset)
 
     class Meta:
         model = SubChapter
