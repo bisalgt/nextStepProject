@@ -33,7 +33,8 @@
     <link rel='stylesheet' href="{% static 'content_css/structure.css' %}">
     <link rel='stylesheet' href="{% static 'content_css/nextstep.css' %}">
     <link rel='stylesheet' href="{% static 'content_css/custom.css' %}">
-
+    {% block extra_css%}
+    {% endblock extra_css%}
     <!-- Revolution Slider -->
     <link rel="stylesheet" href="{% static 'plugins/rs-plugin-5.3.1/css/settings.css' %}">
 <!-- Facebook Pixel Code -->
@@ -53,6 +54,9 @@
         src="https://www.facebook.com/tr?id=3538240776401150&ev=PageView&noscript=1"
     /></noscript>
     <!-- End Facebook Pixel Code -->
+    
+    
+
 </head>
 {% block body %}
 <body class="home template-slider color-custom style-simple button-flat layout-full-width no-content-padding no-shadows header-classic minimalist-header-no sticky-header sticky-tb-color ab-hide subheader-both-center menu-link-color menuo-no-borders menuo-right mm-vertical mobile-tb-center mobile-side-slide mobile-mini-mr-ll be-178">

@@ -104,3 +104,22 @@ class SubChapterCreateView(View):
             return redirect('courses')
         print(form.errors)
         return render(request, self.template_name, {'form': form})
+
+
+
+class CourseEditView(View):
+
+    template_name = 'add_form.html'
+
+    def get(self, request, *args, **kwargs):
+        print(args, kwargs)
+        # course = Course.objects.get("")
+        form = CourseForm()
+        return render(request, self.template_name, {'form': form})
+    
+    def post(self, request, *args, **kwargs):
+        form = CourseForm(request.POST, request.FILES)
+        if form.is_valid():
+            form.save()
+            return redirect('courses')
+        return render(request, self.template_name, {'form': form})

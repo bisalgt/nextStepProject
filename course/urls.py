@@ -1,7 +1,7 @@
 from django.urls import path
 
 from .views import CourseHomeView, CourseDetailView, CourseListView, ContactUsView, \
-    CourseCreateView, ChapterCreateView, SubChapterCreateView
+    CourseCreateView, ChapterCreateView, SubChapterCreateView, CourseEditView
 
 
 
@@ -14,4 +14,5 @@ urlpatterns = [
     path('create-course/', CourseCreateView.as_view(), name='add-course'),
     path('create-chapter/', ChapterCreateView.as_view(), name='add-chapter'),
     path('create-subchapter/', SubChapterCreateView.as_view(), name='add-subchapter'),
+    path('edit-course/<int:id>/<slug:slug>/', CourseEditView.as_view(), name='edit-course'),
 ]

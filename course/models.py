@@ -18,6 +18,9 @@ class Course(models.Model):
     def get_absolute_url(self):
         return reverse("course_detail", kwargs={"id": self.id, "slug": self.slug})
     
+    def get_edit_url(self):
+        return reverse('edit_course', kwargs={"id": self.id})
+    
 
 
 class Chapter(models.Model):
@@ -27,6 +30,9 @@ class Chapter(models.Model):
     def __str__(self):
         return self.title
 
+    def get_edit_url(self):
+        return reverse('edit_chapter', kwargs={"id": self.id})
+
 
 class SubChapter(models.Model):
     chapter = models.ForeignKey(Chapter, on_delete=models.CASCADE)
@@ -34,3 +40,6 @@ class SubChapter(models.Model):
 
     def __str__(self):
         return self.title
+    
+    def get_edit_url(self):
+        return reverse('edit_subchapter', kwargs={"id": self.id})

@@ -3,6 +3,48 @@
 {% load static %}
 
 
+{% block extra_css%}
+<style>
+    .modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content */
+.modal-content {
+  background-color: #fefefe;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+}
+
+/* The Close Button */
+.close {
+  color: #aaaaaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+</style>
+{% endblock extra_css%}
+
 {% block content %}
     <div id="Content">
         <div class="content_wrapper clearfix">
@@ -10,21 +52,43 @@
                 <div class="textwidget">
                     <div class="column mcb-column one column_column  column-margin-20px">
                         <div class="column_attr clearfix" style="padding: 20px 0 0 10%;">
-                            <h1 style="color:#000">{{ course.title }}</h1>
+                            <h1 style="color:#000" class="click_here">{{ course.title }}</h1>
+
+                            <!-- The Modal -->
+                            <div id="myModal" class="modal">
+
+                            <!-- Modal content -->
+                            <div class="modal-content">
+                                <span class="close">&times;</span>
+                                <h4>{{course.title}}</h4>
+                                <textarea id="text_area_field" placeholder="Your name" type="text" name="name" aria-required="true" aria-invalid="false" autocomplete="off" rows=2 columns=100></textarea>
+                                <button id="modalBtn" type="button">Save</button>
+                            </div>
+
+                            </div>
+
+                            {% comment %} <input type="text" class="editor_class" value={{course.title}} />
+                                <input placeholder="Your name" type="text" name="name" id="name" size="40" aria-required="true" aria-invalid="false" value={{course.title}}/>
+                            <!-- <a style="color:black" href="/courses"><button type="button"  style="display: inline;float:right; background-color: rgba(255, 0, 0, 0.898); color:black;">Delete</button></a>
+                            <a style="color:black" href="/courses"><button type="button"  style="float:right; background-color: rgba(255, 255, 0, 0.734); color:black;">Edit</button></a> --> {% endcomment %}
                         </div>
                     </div>
                     <div class="column_attr clearfix" style=" padding: 0 7% 0 15%;">
                         <p style="color:#000; padding:0 0 0 5%">
                             <a href= "{{ course.registration_link }}"><span><b>Fill up the form for registration</b></span></a>
                         </p>
+                        
                     </div>
-
+                    
                     {% for chapter in course.chapter_set.all %}
                         <div class="column_attr clearfix" style=" padding: 0 7% 0 15%;">
-                            <h3 class="themecolor">{{ forloop.counter }}. {{ chapter.title }}</h3>
+                            <h3 class="click_here themecolor" >{{ forloop.counter }}. {{ chapter.title }}</h3>
+                            <!-- <a style="color:black; " href="/courses"><button type="button"  style="float:right; background-color: rgba(255, 0, 0, 0.898); color:black;">Delete</button></a>
+                            <a style="color:black" href="/courses"><button type="button"  style="float:right; background-color: rgba(255, 255, 0, 0.734); color:black;">Edit</button></a> -->
+
                             {% for sub_chapter in chapter.subchapter_set.all %}
-                                <p style="color:#000; padding:0 0 0 5%">
-                                    {{ sub_chapter.title }}
+                                <p class="click_here" style="color:#000; padding:0 0 0 5%">
+                                    - {{ sub_chapter.title }}
                                 </p>
                             {% endfor %}
                         </div>
@@ -42,7 +106,95 @@
     </div>
 {% endblock content %}
 
+{% block extra_script%}
+    <script>
+
+
+        function getCookie(name) {
+            let cookieValue = null;
+            if (document.cookie && document.cookie !== '') {
+                const cookies = document.cookie.split(';');
+                for (let i = 0; i < cookies.length; i++) {
+                    const cookie = cookies[i].trim();
+                    // Does this cookie string begin with the name we want?
+                    if (cookie.substring(0, name.length + 1) === (name + '=')) {
+                        cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                        break;
+                    }
+                }
+            }
+            return cookieValue;
+        }
+const csrftoken = getCookie('csrftoken');
+
+// Get the modal
+
+
+var modal = document.getElementById("myModal");
+
+
+// Get the <span> element that closes the modal
+var span = document.getElementsByClassName("close")[0];
+$('document').ready(function(){
+    console.log("content loaded");
+})
+// $('.click_here').click(function(){
+//     console.log($('.click_here'))
+//     console.log("Howdy guys");
+//     $('#text_area_field').val(data)
+//     modal.style.display = 'block';
+// })
+$('.close').click(function(){
+    modal.style.display = "none";
+})
 
 
 
+// When the user clicks anywhere outside of the modal, close it
+window.onclick = function(event) {
+    // console.log(event.path[0].innerText)
+    var data = event.path[0].innerText;
+    // console.log(data)
+
+    console.log("clickeddd")
+    console.log(event.path[0].className);
+    console.log(data);
+
+    if((event.path[0].className).includes('click_here')){
+        $('#text_area_field').val(data)
+        modal.style.display = 'block';
+    }
+    
+    
+    $('#modalBtn').click(function(){
+        console.log("Modal button clicked");
+        $.ajax({
+            method: 'POST',
+            url: "{% url 'courses' %}",
+            'X-CSRFToken': csrftoken,
+            data: {
+                name: 'This is the value sent'
+            },
+            success(function(data){
+                console.log("success")
+            }),
+            error(function(e){
+                console.log(error)
+            }),
+            
+        })
+    })
+    // $('.click_here').click(function(){
+    //     console.log($('.click_here'))
+    //     console.log("Howdy guys");
+    //     $('#text_area_field').val(data)
+    //     modal.style.display = 'block';
+    // })
+
+  if (event.target == modal) {
+    modal.style.display = "none";
+  }
+}
+</script>
+{% endblock extra_script%}
 
