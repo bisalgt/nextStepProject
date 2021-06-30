@@ -2,7 +2,7 @@ from django.http import request, JsonResponse
 from django.shortcuts import redirect, render
 from django.views import View
 
-from .models import Chapter, Course
+from .models import Chapter, Course, SubChapter
 from .forms import CourseForm, ChapterForm, SubChapterForm
 
 
@@ -49,11 +49,17 @@ class CourseCreateView(View):
     template_name = 'add_form.html'
 
     def get(self, request, *args, **kwargs):
+        print('hereer')
         form = CourseForm()
         return render(request, self.template_name, {'form': form})
     
     def post(self, request, *args, **kwargs):
+        if request.is_ajax():
+            print('ajaxedddd')
         form = CourseForm(request.POST, request.FILES)
+        print('hrere', request.POST, request.FILES)
+        print('---------------------------')
+        print('---------------------------')
         if form.is_valid():
             form.save()
             return redirect('courses')
@@ -107,19 +113,19 @@ class SubChapterCreateView(View):
 
 
 
-class CourseEditView(View):
+class EditView(View):
 
     template_name = 'add_form.html'
-
-    def get(self, request, *args, **kwargs):
-        print(args, kwargs)
-        # course = Course.objects.get("")
-        form = CourseForm()
-        return render(request, self.template_name, {'form': form})
     
     def post(self, request, *args, **kwargs):
-        form = CourseForm(request.POST, request.FILES)
-        if form.is_valid():
-            form.save()
-            return redirect('courses')
-        return render(request, self.template_name, {'form': form})
+        print(args, kwargs)
+        print(request.POST)
+        course_id = request.POST.get('courseId')
+        chapter_id = request.POST.get('chapterId')
+        subchapter_id = request.POST.get('subChapterId')
+        title = request.POST.get('title')
+        if subchapter_id:
+            sub_chapter = SubChapter.objects.get(subchapter_id)
+        # elif chapter_id:
+
+        # return JsonResponse({'check': True})

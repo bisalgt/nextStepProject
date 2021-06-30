@@ -52,7 +52,7 @@
                 <div class="textwidget">
                     <div class="column mcb-column one column_column  column-margin-20px">
                         <div class="column_attr clearfix" style="padding: 20px 0 0 10%;">
-                            <h1 style="color:#000" class="click_here">{{ course.title }}</h1>
+                            <h1 style="color:#000" class="click_here course_{{course.id}}">{{ course.title }}</h1>
 
                             <!-- The Modal -->
                             <div id="myModal" class="modal">
@@ -82,12 +82,12 @@
                     
                     {% for chapter in course.chapter_set.all %}
                         <div class="column_attr clearfix" style=" padding: 0 7% 0 15%;">
-                            <h3 class="click_here themecolor" >{{ forloop.counter }}. {{ chapter.title }}</h3>
+                            <h3 class="click_here course_{{course.id}} chapter_{{chapter.id}} themecolor" >{{ forloop.counter }}. {{ chapter.title }}</h3>
                             <!-- <a style="color:black; " href="/courses"><button type="button"  style="float:right; background-color: rgba(255, 0, 0, 0.898); color:black;">Delete</button></a>
                             <a style="color:black" href="/courses"><button type="button"  style="float:right; background-color: rgba(255, 255, 0, 0.734); color:black;">Edit</button></a> -->
 
                             {% for sub_chapter in chapter.subchapter_set.all %}
-                                <p class="click_here" style="color:#000; padding:0 0 0 5%">
+                                <p class="click_here course_{{course.id}} chapter_{{chapter.id}} subchapter_{{sub_chapter.id}}" style="color:#000; padding:0 0 0 5%">
                                     - {{ sub_chapter.title }}
                                 </p>
                             {% endfor %}
@@ -108,7 +108,9 @@
 
 {% block extra_script%}
     <script>
-
+        $('document').ready(function(){
+            console.log("content loaded");
+        })
 
         function getCookie(name) {
             let cookieValue = null;
@@ -135,9 +137,7 @@ var modal = document.getElementById("myModal");
 
 // Get the <span> element that closes the modal
 var span = document.getElementsByClassName("close")[0];
-$('document').ready(function(){
-    console.log("content loaded");
-})
+
 // $('.click_here').click(function(){
 //     console.log($('.click_here'))
 //     console.log("Howdy guys");
@@ -154,15 +154,35 @@ $('.close').click(function(){
 window.onclick = function(event) {
     // console.log(event.path[0].innerText)
     var data = event.path[0].innerText;
+    var classNames = event.path[0].className;
+    classList = classNames.split(' ')
     // console.log(data)
 
     console.log("clickeddd")
-    console.log(event.path[0].className);
+    console.log(classNames);
     console.log(data);
 
-    if((event.path[0].className).includes('click_here')){
+    if((classNames).includes('click_here')){
         $('#text_area_field').val(data)
         modal.style.display = 'block';
+        
+        for(let i=0; i<classList.length; i++){
+            if (classList[i].includes('course_')){
+                var courseId = classList[i].split('_')[1];
+            }
+            
+            if (classList[i].includes('chapter_')){
+                var chapterId = classList[i].split('_')[1];
+            }
+
+            if (classList[i].includes('subchapter_')){
+                var subChapterId = classList[i].split('_')[1];
+            }
+            
+        }
+
+        console.log(courseId, chapterId, subChapterId)
+
     }
     
     
@@ -170,19 +190,22 @@ window.onclick = function(event) {
         console.log("Modal button clicked");
         $.ajax({
             method: 'POST',
-            url: "{% url 'courses' %}",
-            'X-CSRFToken': csrftoken,
+            url: "{% url 'edit' %}",
+            csrf_token: csrftoken,
             data: {
-                name: 'This is the value sent'
+                courseId: courseId,
+                chapterId: chapterId,
+                subChapterId: subChapterId
             },
-            success(function(data){
-                console.log("success")
-            }),
-            error(function(e){
-                console.log(error)
-            }),
-            
+            headers: {'X-CSRFToken': csrftoken},
         })
+        .done (function(data){
+                console.log("success",)
+            })
+        .fail(function(e){
+            console.log('error', e)
+        })
+
     })
     // $('.click_here').click(function(){
     //     console.log($('.click_here'))
