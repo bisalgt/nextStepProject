@@ -124,8 +124,8 @@ class EditView(View):
         chapter_id = request.POST.get('chapterId')
         subchapter_id = request.POST.get('subChapterId')
         title = request.POST.get('title')
-        if subchapter_id:
-            sub_chapter = SubChapter.objects.get(subchapter_id)
+        # if subchapter_id:
+        #     sub_chapter = SubChapter.objects.get(subchapter_id)
         # elif chapter_id:
 
-        # return JsonResponse({'check': True})
+        return JsonResponse({'check': True})
