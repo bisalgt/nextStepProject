@@ -118,14 +118,38 @@ class EditView(View):
     template_name = 'add_form.html'
     
     def post(self, request, *args, **kwargs):
+        print('----------------XXXXXXXXXXXXXXXXXXX--------------------------------')
         print(args, kwargs)
         print(request.POST)
-        course_id = request.POST.get('courseId')
-        chapter_id = request.POST.get('chapterId')
-        subchapter_id = request.POST.get('subChapterId')
-        title = request.POST.get('title')
-        # if subchapter_id:
-        #     sub_chapter = SubChapter.objects.get(subchapter_id)
-        # elif chapter_id:
-
-        return JsonResponse({'check': True})
+        title = None
+        check=False
+        if request.POST.get('newTitle'):
+            check = True
+            course_id = request.POST.get('courseId')
+            chapter_id = request.POST.get('chapterId')
+            subchapter_id = request.POST.get('subChapterId')
+            title = request.POST.get('newTitle')
+            if subchapter_id:
+                sub_chapter = SubChapter.objects.get(id=subchapter_id)
+                # if not title:
+                #     print( 'no titleeee ----------------------------------')
+                #     sub_chapter.delete()
+                # else:
+                sub_chapter.title = title
+                sub_chapter.save()
+                data = {'subchapter_id': subchapter_id}
+                print(sub_chapter, '11111111111111111111111')
+            elif chapter_id:
+                chapter = Chapter.objects.get(id=chapter_id)
+                chapter.title = title
+                chapter.save()
+                data = {'chapter_id': chapter_id}
+                print(chapter, '2222222222222222222222')
+            elif course_id:
+                course = Course.objects.get(id=course_id)
+                course.title = title
+                course.save()
+                data = {'course_id' : course_id}
+                print(course, '33333333333333333333333')
+            data['title'] = title
+        return JsonResponse({'check': check, 'data': data})
