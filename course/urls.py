@@ -1,7 +1,10 @@
+from os import name
 from django.urls import path
+from django.contrib.auth.views import LoginView, LogoutView
 
 from .views import CourseHomeView, CourseDetailView, CourseListView, ContactUsView, \
-    CourseCreateView, ChapterCreateView, SubChapterCreateView, EditView
+    CourseCreateView, ChapterCreateView, SubChapterCreateView, EditView, CourseUpdateView
+
 
 
 
@@ -14,5 +17,8 @@ urlpatterns = [
     path('create-course/', CourseCreateView.as_view(), name='add-course'),
     path('create-chapter/', ChapterCreateView.as_view(), name='add-chapter'),
     path('create-subchapter/', SubChapterCreateView.as_view(), name='add-subchapter'),
-    path('edit/', EditView.as_view(), name='edit'),
+    path('edit/', EditView.as_view(), name='edit'),  
+    path('course-detail/<int:id>/<slug:slug>/update/', CourseUpdateView.as_view(), name='course_edit'),
+    path('accounts-login/', LoginView.as_view(template_name='login.html'), name='login'),
+    path('accounts-logout/', LogoutView.as_view(), name='logout'),
 ]

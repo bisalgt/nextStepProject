@@ -52,7 +52,7 @@
                 <div class="textwidget">
                     <div class="column mcb-column one column_column  column-margin-20px">
                         <div class="column_attr clearfix" style="padding: 20px 0 0 10%;">
-                            <h1 style="color:#000" class="click_here course_{{course.id}}">{{ course.title }}</h1>
+                            <h1 style="color:#000" class="course_{{course.id}}"><a href="{{course.get_absolute_url}}update/">{{ course.title }}</a></h1>
 
                             <!-- The Modal -->
                             <div id="myModal" class="modal">

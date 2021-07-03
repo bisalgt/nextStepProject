@@ -1,6 +1,8 @@
 from django.http import request, JsonResponse
 from django.shortcuts import redirect, render
 from django.views import View
+from django.views.generic.edit import UpdateView
+from django.contrib.auth.mixins import LoginRequiredMixin
 
 from .models import Chapter, Course, SubChapter
 from .forms import CourseForm, ChapterForm, SubChapterForm
@@ -44,7 +46,7 @@ class ContactUsView(View):
         return render(request, self.template_name)
 
 
-class CourseCreateView(View):
+class CourseCreateView(LoginRequiredMixin, View):
 
     template_name = 'add_form.html'
 
@@ -66,7 +68,7 @@ class CourseCreateView(View):
         return render(request, self.template_name, {'form': form})
 
 
-class ChapterCreateView(View):
+class ChapterCreateView(LoginRequiredMixin, View):
 
     template_name = 'add_form.html'
 
@@ -82,7 +84,7 @@ class ChapterCreateView(View):
         return render(request, self.template_name, {'form': form})
 
 
-class SubChapterCreateView(View):
+class SubChapterCreateView(LoginRequiredMixin, View):
 
     template_name = 'add_form.html'
 
@@ -113,7 +115,7 @@ class SubChapterCreateView(View):
 
 
 
-class EditView(View):
+class EditView(LoginRequiredMixin, View):
 
     template_name = 'add_form.html'
     
@@ -153,3 +155,10 @@ class EditView(View):
                 print(course, '33333333333333333333333')
             data['title'] = title
         return JsonResponse({'check': check, 'data': data})
+
+
+
+class CourseUpdateView(LoginRequiredMixin, UpdateView):
+    model = Course
+    form_class = CourseForm
+    template_name = 'update_course.html'
