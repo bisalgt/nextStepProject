@@ -9,8 +9,8 @@ class Course(models.Model):
     duration = models.DurationField(default=timedelta(weeks=8))
     charge = models.IntegerField(default=8000)
     image = models.ImageField()
-    registration_link = models.URLField(null=True, blank=True)
-    slug = models.SlugField(null=True, blank=True)
+    registration_link = models.URLField()
+    slug = models.SlugField()
 
     def __str__(self):
         return self.title
@@ -21,6 +21,9 @@ class Course(models.Model):
     def get_edit_url(self):
         return reverse('edit_course', kwargs={"id": self.id})
     
+    def save(self, *args, **kwargs):
+        self.slug = 'course-content-of-'+ self.title.replace(' ', '-')
+        return super().save(*args, **kwargs)
 
 
 class Chapter(models.Model):

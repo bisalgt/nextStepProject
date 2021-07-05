@@ -9,7 +9,7 @@ class CourseForm(forms.ModelForm):
 
     class Meta:
         model = Course
-        fields = '__all__'
+        fields = ['title', 'description', 'duration', 'charge', 'image', 'registration_link']
 
 
 
