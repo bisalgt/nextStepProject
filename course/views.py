@@ -164,6 +164,14 @@ class CourseUpdateView(LoginRequiredMixin, UpdateView):
     form_class = CourseForm
     template_name = 'update_course.html'
 
+    # def get_context_data(self, **kwargs):
+    #     context = super().get_context_data(**kwargs)
+    #     print(kwargs, context, self)
+    #     context["course"] = Course.objects.get(id=kwargs["pk"])
+    #     print(context)
+    #     return context
+    
+
 
 class SubChapterDeleteView(LoginRequiredMixin, DeleteView):
     model = SubChapter
@@ -172,5 +180,10 @@ class SubChapterDeleteView(LoginRequiredMixin, DeleteView):
 
 class ChapterDeleteView(LoginRequiredMixin, DeleteView):
     model = Chapter
+    template_name = 'delete_content.html'
+    success_url = reverse_lazy('courses')
+
+class CourseDeleteView(LoginRequiredMixin, DeleteView):
+    model = Course
     template_name = 'delete_content.html'
     success_url = reverse_lazy('courses')

@@ -10,7 +10,8 @@
                                     <div class="mcb-wrap-inner">
                                         <div class="column mcb-column one column_column">
                                             <div class="column_attr clearfix">
-                                                <h2>Lets create new course and its contents!</h2>
+                                                <h2>Lets create new course and its contents!{{object}}</h2>
+                                                <a href="{% url 'course_delete' object.id %}"><button class="submit" style="color: white; background-color: red; float: right;">Delete Course</button> </a>
                                                 <hr class="no_line" style="margin:0 auto 10px">
                                                 <div id="contactWrapper">
                                                     <form method="post" id="contactform" enctype="multipart/form-​data">

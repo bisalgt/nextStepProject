@@ -2,7 +2,7 @@ from os import name
 from django.urls import path
 from django.contrib.auth.views import LoginView, LogoutView
 
-from .views import ChapterDeleteView, CourseHomeView, CourseDetailView, CourseListView, ContactUsView, \
+from .views import ChapterDeleteView, CourseDeleteView, CourseHomeView, CourseDetailView, CourseListView, ContactUsView, \
     CourseCreateView, ChapterCreateView, SubChapterCreateView, EditView, CourseUpdateView, SubChapterDeleteView, \
         ChapterDeleteView
 
@@ -25,4 +25,5 @@ urlpatterns = [
     path('accounts-logout/', LogoutView.as_view(), name='logout'),
     path('sub-chapter/<int:pk>/delete/', SubChapterDeleteView.as_view(), name='sub_chapter_delete'),
     path('chapter/<int:pk>/delete/', ChapterDeleteView.as_view(), name='chapter_delete'),
+    path('course/<int:pk>/delete/', CourseDeleteView.as_view(), name='course_delete'),
 ]
