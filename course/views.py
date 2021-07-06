@@ -1,8 +1,9 @@
 from django.http import request, JsonResponse
 from django.shortcuts import redirect, render
 from django.views import View
-from django.views.generic.edit import UpdateView
+from django.views.generic.edit import DeleteView, UpdateView
 from django.contrib.auth.mixins import LoginRequiredMixin
+from django.urls import reverse_lazy
 
 from .models import Chapter, Course, SubChapter
 from .forms import CourseForm, ChapterForm, SubChapterForm
@@ -162,3 +163,14 @@ class CourseUpdateView(LoginRequiredMixin, UpdateView):
     model = Course
     form_class = CourseForm
     template_name = 'update_course.html'
+
+
+class SubChapterDeleteView(LoginRequiredMixin, DeleteView):
+    model = SubChapter
+    template_name = 'delete_content.html'
+    success_url = reverse_lazy('courses')
+
+class ChapterDeleteView(LoginRequiredMixin, DeleteView):
+    model = Chapter
+    template_name = 'delete_content.html'
+    success_url = reverse_lazy('courses')

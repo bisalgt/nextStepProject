@@ -2,7 +2,6 @@
 {% extends 'base.html' %}
 {% load static %}
 
-
 {% block extra_css%}
 <style>
     .modal {
@@ -63,6 +62,7 @@
                                 <h4>{{course.title}}</h4>
                                 <textarea id="text_area_field" placeholder="Your name" type="text" name="name" aria-required="true" aria-invalid="false" autocomplete="off" rows=2 columns=100></textarea>
                                 <button id="modalBtn" type="button">Save</button>
+                                <a id="deleteLink" href="#"><button id="deleteBtn" type="button" >Delete</button> </a>
                             </div>
 
                             </div>
@@ -212,9 +212,23 @@
                 }
 
                 console.log(courseId, chapterId, subChapterId)
+                if(subChapterId){
+                    console.log(subChapterId, 'subchapter id existes')
+                    console.log("/sub-chapter/"+subChapterId+"/delete/")
+                    var link = "/sub-chapter/"+subChapterId+"/delete/"
+                    $('#deleteLink').attr("href", link)
+                } else if(chapterId){
+                    console.log(chapterId, 'Chapter id existes')
+                    var link = "/chapter/"+chapterId+"/delete/"
+                    $('#deleteLink').attr("href", link)
+                }
+                
+                
 
-        
                 if (classNames.includes('course_')){
+
+
+
                     $('#modalBtn').unbind().click(function(e){
                         e.preventDefault();
                         console.log("Modal button clicked");
