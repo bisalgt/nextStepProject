@@ -1,5 +1,5 @@
 from django.db import models
-from django.urls import reverse
+from django.urls import reverse, reverse_lazy
 
 from datetime import timedelta
 
@@ -16,13 +16,12 @@ class Course(models.Model):
         return self.title
     
     def get_absolute_url(self):
-        return reverse("course_detail", kwargs={"id": self.id, "slug": self.slug})
-    
-    def get_edit_url(self):
-        return reverse('edit_course', kwargs={"id": self.id})
+        print('Absolute url  ; ',{"id": self.id, "slug": self.slug})
+        return reverse_lazy("course_detail", kwargs={"id": self.id, "slug": self.slug})
+
     
     def save(self, *args, **kwargs):
-        self.slug = 'course-content-of-'+ self.title.replace(' ', '-')
+        self.slug = 'course-content-of-' + self.title.lower().replace('.', ' ').replace(' ', '-').replace('\\', ' ').replace('/', ' ')
         return super().save(*args, **kwargs)
 
 
