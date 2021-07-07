@@ -1,0 +1,78 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block body %}
+    <body class="color-custom style-simple button-flat layout-full-width no-shadows header-classic minimalist-header-no sticky-header sticky-tb-color ab-hide subheader-both-center menu-link-color menuo-no-borders menuo-right mm-vertical mobile-tb-center mobile-side-slide mobile-mini-mr-ll be-178">
+{% endblock body %}
+
+{% block sub_header %}
+    <div id="Subheader" style="padding:100px 0;">
+        <div class="container">
+            <div class="column one">
+                <h1 class="title">Lets create the content!</h1>
+            </div>
+        </div>
+    </div>
+{% endblock sub_header %}
+
+{% block content %}
+    <div id="Content">
+        <div class="content_wrapper clearfix">
+            <div class="sections_group">
+                <div class="entry-content">
+                    <div class="section mcb-section" style="padding-top:0px; padding-bottom:70px;">
+                        <div class="section_wrapper mcb-section-inner">
+                            <div class="wrap mcb-wrap one-fourth  column-margin-20px valign-top clearfix" style="padding:0 1%">
+                                <div class="mcb-wrap-inner">
+                                    <div class="column mcb-column one column_column">
+                                        <div class="column_attr clearfix" style=" padding:0 0 0 10px;">
+                                            <h3><a href="{% url 'add-course' %}"><button type='buttton'>Create Course</button></a></h3>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="wrap mcb-wrap one-fourth  column-margin-20px valign-top clearfix" style="padding:0 1%">
+                                <div class="mcb-wrap-inner">
+                                    <div class="column mcb-column one column_column">
+                                        <div class="column_attr clearfix" style=" padding:0 0 0 10px;">
+                                            <h3><a href="{% url 'add-chapter' %}"><button type='buttton'>Add Chapter</button></a></h3>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="wrap mcb-wrap one-fourth  column-margin-20px valign-top clearfix" style="padding:0 1%">
+                                <div class="mcb-wrap-inner">
+                                    <div class="column mcb-column one column_column">
+                                        <div class="column_attr clearfix" style=" padding:0 0 0 10px;">
+                                            <h3><a href="{% url 'add-subchapter' %}"><button type='buttton'>Add SubChapter</button></a></h3>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="wrap mcb-wrap one-fourth  column-margin-20px valign-top clearfix" style="padding:0 1%">
+                                <div class="mcb-wrap-inner">
+                                    <div class="column mcb-column one column_column">
+                                        <div class="column_attr clearfix" style=" padding:0 0 0 10px;">
+                                            <h3><a href="#"><button type='buttton'>Sign Up</button></a></h3>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="wrap mcb-wrap one-fourth  column-margin-20px valign-top clearfix" style="padding:0 1%">
+                                <div class="mcb-wrap-inner">
+                                    <div class="column mcb-column one column_column">
+                                        <div class="column_attr clearfix" style=" padding:0 0 0 10px;">
+                                            <h3><a href="/next-step-admin"><button type='buttton'>Django Admin</button></a></h3>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock content %}

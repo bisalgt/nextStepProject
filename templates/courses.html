@@ -25,12 +25,12 @@
                     <div class="section mcb-section" style="padding-top:0px; padding-bottom:70px;">
                         <div class="section_wrapper mcb-section-inner">
                         {% for course in courses %}
-                            <div class="wrap mcb-wrap one-fourth  column-margin-20px valign-top clearfix" style="padding:0 1%">
+                            <div class="wrap mcb-wrap one-fourth  column-margin-20px valign-top clearfix" style="padding:0 1%; text-align: center;">
                                 <div class="mcb-wrap-inner">
                                     <div class="column mcb-column one column_image">
                                         <div class="image_frame image_item no_link scale-with-grid no_border">
                                             <div class="image_wrapper">
-                                                <img class="scale-with-grid" src="{{ course.image.url }}" alt="img">
+                                                <a href="{{ course.get_absolute_url }}"><img class="scale-with-grid" src="{{ course.image.url }}" alt="img"></a>
                                             </div>
                                         </div>
                                     </div>

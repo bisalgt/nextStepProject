@@ -43,8 +43,8 @@
                                         </div>
                                     </div>
                                     {% for course in courses %}
-                                        <div class="column mcb-column one-fourth column_column">
-                                            <div class="column_attr clearfix" style=" background-image:url({{ course.image.url }}); background-repeat:no-repeat; background-position:left top; padding:100px 0 31px 5px; max-width: 140px; margin: 0 auto;">
+                                        <div class="column mcb-column one-fourth column_column" style="text-align: center;">
+                                            <div class="column_attr clearfix" style=" background-image:url({{ course.image.url }}); background-repeat:no-repeat; background-position:center top; padding:100px 0 31px 5px; max-width: 140px; margin: 0 auto;">
                                                 <h4 style="margin: 0;"><a href="{{ course.get_absolute_url }}">{{ course.title }}</a></h4>
                                             </div>
                                         </div>

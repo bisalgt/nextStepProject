@@ -4,6 +4,7 @@ from django.views import View
 from django.views.generic.edit import DeleteView, UpdateView
 from django.contrib.auth.mixins import LoginRequiredMixin
 from django.urls import reverse_lazy
+from django.views.generic import TemplateView
 
 from .models import Chapter, Course, SubChapter
 from .forms import CourseForm, ChapterForm, SubChapterForm
@@ -187,3 +188,7 @@ class CourseDeleteView(LoginRequiredMixin, DeleteView):
     model = Course
     template_name = 'delete_content.html'
     success_url = reverse_lazy('courses')
+
+
+class EditorialView(LoginRequiredMixin, TemplateView):
+    template_name = "editor_site.html"

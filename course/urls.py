@@ -4,7 +4,7 @@ from django.contrib.auth.views import LoginView, LogoutView
 
 from .views import ChapterDeleteView, CourseDeleteView, CourseHomeView, CourseDetailView, CourseListView, ContactUsView, \
     CourseCreateView, ChapterCreateView, SubChapterCreateView, EditView, CourseUpdateView, SubChapterDeleteView, \
-        ChapterDeleteView
+        ChapterDeleteView, EditorialView
 
 
 
@@ -26,4 +26,5 @@ urlpatterns = [
     path('sub-chapter/<int:pk>/delete/', SubChapterDeleteView.as_view(), name='sub_chapter_delete'),
     path('chapter/<int:pk>/delete/', ChapterDeleteView.as_view(), name='chapter_delete'),
     path('course/<int:pk>/delete/', CourseDeleteView.as_view(), name='course_delete'),
+    path('edit-site/',EditorialView.as_view(), name='edit_site')
 ]
