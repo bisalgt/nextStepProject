@@ -70,23 +70,39 @@ class CourseCreateView(LoginRequiredMixin, View):
 
 class ChapterCreateView(LoginRequiredMixin, View):
 
-    template_name = 'add_form.html'
+    template_name = 'add_chapter.html'
 
     def get(self, request, *args, **kwargs):
         form = ChapterForm()
+        # print(form)
         return render(request, self.template_name, {'form': form})
     
     def post(self, request, *args, **kwargs):
         form = ChapterForm(request.POST)
+        csrf_token = request.POST.get('csrfmiddlewaretoken')
+        course = request.POST.get('course')
+        print(request.POST)
+        extra_title = list(request.POST.values())[3 :]
         if form.is_valid():
             form.save()
+            if extra_title.__len__():
+                data = {
+                    "csrfmiddlewaretoken": csrf_token,
+                    "course": course
+                }
+                for title in extra_title:
+                    if data.get("title"):
+                        del data["title"]
+                    data["title"] = title
+                    f = ChapterForm(data)
+                    f.save()
             return redirect('courses')
         return render(request, self.template_name, {'form': form})
 
 
 class SubChapterCreateView(LoginRequiredMixin, View):
 
-    template_name = 'add_form.html'
+    template_name = 'add_subchapter.html'
 
     def get(self, request, *args, **kwargs):
         form0 = ChapterForm()
@@ -101,8 +117,23 @@ class SubChapterCreateView(LoginRequiredMixin, View):
         copied_query = request.POST.copy()
         copied_query.pop('course')
         form = SubChapterForm(copied_query)
+        print(copied_query)
+        csrf_token = request.POST.get('csrfmiddlewaretoken')
+        chapter = request.POST.get('chapter')
+        extra_title = list(request.POST.values())[4 :]
         if form.is_valid():
             form.save()
+            if extra_title.__len__():
+                data = {
+                    "csrfmiddlewaretoken": csrf_token,
+                    "chapter": chapter
+                }
+                for title in extra_title:
+                    if data.get("title"):
+                        del data["title"]
+                    data["title"] = title
+                    f = SubChapterForm(data)
+                    f.save()
             return redirect('courses')
         return render(request, self.template_name, {'form': form})
 

@@ -1,0 +1,75 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+
+{% block content %}
+                            <div class="section mcb-section" style="padding-top:110px; padding-bottom:70px;">
+                            <div class="section_wrapper mcb-section-inner">
+                                <div class="wrap mcb-wrap two-third valign-top clearfix" style="padding:0 4% 0 0">
+                                    <div class="mcb-wrap-inner">
+                                        <div class="column mcb-column one column_column">
+                                            <div class="column_attr clearfix">
+                                                <h2>Lets create new course and its contents!</h2>
+                                                <hr class="no_line" style="margin:0 auto 10px">
+                                                <div id="contactWrapper">
+                                                    <form method="post" id="contactform" enctype="multipart/form-​data">
+                                                        {% csrf_token %}
+                                                        {{form.as_p}}
+                                                        
+
+                                                        <div id="insertTitleBox" class="column one"> 
+                                                        </div>
+                                                        
+                                                        <div class="column one">
+                                                            <input type="button" value="More Title" id="addMoreTitle">
+                                                        </div>
+
+                                                        <div class="column one">
+                                                            <input type="submit" value="submit" id="submit">
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+{% endblock content %}
+
+{% block extra_script%}
+    <script>
+    $(document).ready(function(){
+        console.log("loadedd")
+        
+        var count = 1;
+
+        let formId = document.getElementById("contactform");
+        formId.setAttribute('method', 'post')
+        formId.setAttribute('enctype', 'multipart/form-data')
+
+        $('#id_course').val('');
+        $('#id_title').val('');
+        $("#id_chapter").empty();
+
+        function appendTitleBox(){
+            var field = document.createElement("input");
+            field.name="title"+"_"+count;
+            field.id = "title"+"_"+count;
+            field.type="text";
+            field.placeholder = "Add Title";
+            field.style.margin = "10px 0px 10px 0px";
+            field.required = true;
+            document.getElementById("insertTitleBox").appendChild(field);        
+        }
+
+        $('#addMoreTitle').click(function(){
+            console.log("Hey its clicked or changed")
+            count += 1;
+            appendTitleBox();
+            
+        })
+    })
+    </script>
+{% endblock extra_script%}
