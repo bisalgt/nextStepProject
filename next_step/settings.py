@@ -40,6 +40,7 @@ INSTALLED_APPS = [
 
     # 'user defined apps'
     'course',
+    'accounts',
 ]
 
 MIDDLEWARE = [
@@ -147,3 +148,5 @@ LOGIN_URL = reverse_lazy('login')
 LOGOUT_REDIRECT_URL = reverse_lazy('login')
 
 LOGIN_REDIRECT_URL = reverse_lazy('home')
+
+AUTH_USER_MODEL = 'accounts.User'

@@ -18,7 +18,7 @@ class CourseDetailView(View):
     def get(self, request, *args, **kwargs):
         id = kwargs['id']
         slug = kwargs['slug']
-        print(self, kwargs)
+        # print(self, kwargs)
         course = Course.objects.filter(id=id).get(slug=slug)
         return render(request, self.template_name, {'course': course})
     
@@ -29,7 +29,7 @@ class CourseHomeView(View):
 
     def get(self, request, *args, **kwargs):
         courses = Course.objects.all()[:8]
-        print(courses[0].get_absolute_url())
+        # print(courses[0].get_absolute_url())
         return render(request, self.template_name, {'courses': courses})
 
 
