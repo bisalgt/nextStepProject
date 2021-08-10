@@ -2645,3 +2645,908 @@ Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
 Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
 Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
 Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /static/content_images/retina-NextStep.png
+Not Found: /static/content_images/retina-NextStep.png
+<course.views.CourseDetailView object at 0x7f2665f74fd0> {'id': 14, 'slug': 'course-content-of-python-and-django'}
+<course.views.CourseDetailView object at 0x7f2665f23550> {'id': 14, 'slug': 'course-content-of-python-and-django'}
+<course.views.CourseDetailView object at 0x7f2665efb890> {'id': 14, 'slug': 'course-content-of-python-and-django'}
+<course.views.CourseDetailView object at 0x7f2665f74fd0> {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7f2665f9f750> {'id': 14, 'slug': 'course-content-of-python-and-django'}
+<course.views.CourseDetailView object at 0x7f2665f1ca90> {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Not Found: /robots.txt
+Not Found: /ads.txt
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /favicon.ico
+Not Found: /static/content_images/retina-NextStep.png
+Not Found: /static/content_images/retina-NextStep.png
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Invalid HTTP_HOST header: 'mail.nextstepinfotech.com'. You may need to add 'mail.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Not Found: /robots.txt
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Not Found: /robots.txt
+<course.views.CourseDetailView object at 0x7f93fc83bd10> {'id': 14, 'slug': 'course-content-of-python-and-django'}
+<course.views.CourseDetailView object at 0x7f93fc7c2250> {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+<course.views.CourseDetailView object at 0x7f93fc799590> {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7f93fc8577d0> {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /robots.txt
+Not Found: /ads.txt
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Not Found: /wp-includes/wlwmanifest.xml
+Not Found: /xmlrpc.php
+Not Found: /wp-json/wp/v2/users/
+Not Found: /wp-json/oembed/1.0/embed
+Not Found: /xmlrpc.php
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /robots.txt
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /sales
+<course.views.CourseDetailView object at 0x7f741b95c710> {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /robots.txt
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /robots.txt
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /robots.txt
+Not Found: /ads.txt
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Not Found: /wp-login.php
+Not Found: /admin/
+Not Found: /downloader/
+Not Found: /admin.php
+Not Found: /Backoffice/
+Not Found: /administrator/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /favicon.ico
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /wp-admin/css/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /robots.txt
+Not Found: /ads.txt
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7f203520bed0> {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /static/content_images/retina-NextStep.png
+<course.views.CourseDetailView object at 0x7eff2cf2c790> {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7eff2cf2c790> {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7eff2cea4690> {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7eff2cf20490> {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /archivarix.cms.php
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7f02e48910d0> {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /static/content_images/retina-NextStep.png
+<course.views.CourseDetailView object at 0x7f02e48910d0> {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: //
+Not Found: /wordpress
+Not Found: /try
+Not Found: /backup
+Not Found: /test
+Not Found: /dev
+Not Found: /old
+Not Found: /OLD
+Not Found: /new
+Not Found: /NEW
+Not Found: /wp
+Not Found: /robots.txt
+<course.views.CourseDetailView object at 0x7f5fdd3e1b50> {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7fbff20a0fd0> {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Not Found: /robots.txt
+Not Found: /humans.txt
+Not Found: /ads.txt
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /robots.txt
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /robots.txt
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /hsearchresult.aspx
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /robots.txt
+Not Found: /ads.txt
+Not Found: /robots.txt
+<course.views.CourseDetailView object at 0x7ff44e76afd0> {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /robots.txt
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7f16cd9dc410> {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+<course.views.CourseDetailView object at 0x7f16cda5e4d0> {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+<course.views.CourseDetailView object at 0x7f16cd9aac90> {'id': 14, 'slug': 'course-content-of-python-and-django'}
+<course.views.CourseDetailView object at 0x7f16cd91abd0> {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /robots.txt
+Not Found: /ads.txt
+Not Found: /robots.txt
+<course.views.CourseDetailView object at 0x7f273d943e90> {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7f273d899550> {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7f273d844bd0> {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7f273d8837d0> {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+<course.views.CourseDetailView object at 0x7f273d88a2d0> {'id': 14, 'slug': 'course-content-of-python-and-django'}
+<course.views.CourseDetailView object at 0x7f273d894d10> {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Not Found: /static/content_images/retina-NextStep.png
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Not Found: /wp-includes/wlwmanifest.xml
+Not Found: /xmlrpc.php
+Not Found: /wp-json/wp/v2/users/
+Not Found: /wp-json/oembed/1.0/embed
+Not Found: /xmlrpc.php
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+/course-detail/14/course-content-of-python-and-django/
+Absolute url  ;  {'id': 14, 'slug': 'course-content-of-python-and-django'}
+Absolute url  ;  {'id': 15, 'slug': 'course-content-of-dot-net-core'}
+Absolute url  ;  {'id': 16, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 17, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/mysql/base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/cursors.py", line 206, in execute
+    res = self._query(query)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/cursors.py", line 319, in _query
+    db.query(q)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/connections.py", line 259, in query
+    _mysql.connection.query(self, query)
+MySQLdb._exceptions.ProgrammingError: (1146, "Table 'httpnextstepinfo_db.course_course' doesn't exist")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 32, in get
+    print(courses[0].get_absolute_url())
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 317, in __getitem__
+    qs._fetch_all()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/sql/compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/mysql/base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/cursors.py", line 206, in execute
+    res = self._query(query)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/cursors.py", line 319, in _query
+    db.query(q)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/connections.py", line 259, in query
+    _mysql.connection.query(self, query)
+django.db.utils.ProgrammingError: (1146, "Table 'httpnextstepinfo_db.course_course' doesn't exist")
+Not Found: /favicon.ico
+Not Found: /login
+Internal Server Error: /courses/
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/mysql/base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/cursors.py", line 206, in execute
+    res = self._query(query)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/cursors.py", line 319, in _query
+    db.query(q)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/connections.py", line 259, in query
+    _mysql.connection.query(self, query)
+MySQLdb._exceptions.ProgrammingError: (1146, "Table 'httpnextstepinfo_db.course_course' doesn't exist")
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 42, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 168, in render
+    len_values = len(values)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 262, in __len__
+    self._fetch_all()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/sql/compiler.py", line 1175, in execute_sql
+    cursor.execute(sql, params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 98, in execute
+    return super().execute(sql, params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 66, in execute
+    return self._execute_with_wrappers(sql, params, many=False, executor=self._execute)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 75, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/utils.py", line 84, in _execute
+    return self.cursor.execute(sql, params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/mysql/base.py", line 73, in execute
+    return self.cursor.execute(query, args)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/cursors.py", line 206, in execute
+    res = self._query(query)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/cursors.py", line 319, in _query
+    db.query(q)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/connections.py", line 259, in query
+    _mysql.connection.query(self, query)
+django.db.utils.ProgrammingError: (1146, "Table 'httpnextstepinfo_db.course_course' doesn't exist")
