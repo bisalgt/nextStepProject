@@ -1,7 +1,7 @@
+from datetime import timedelta
 from django.db import models
 from django.urls import reverse, reverse_lazy
-
-from datetime import timedelta
+from django.template.defaultfilters import slugify
 
 class Course(models.Model):
     title = models.CharField(max_length=250)
@@ -21,7 +21,7 @@ class Course(models.Model):
 
     
     def save(self, *args, **kwargs):
-        self.slug = 'course-content-of-' + self.title.lower().replace('.', ' ').replace(' ', '-').replace('\\', ' ').replace('/', ' ')
+        self.slug = 'course-content-of-' + slugify(self.title)
         return super().save(*args, **kwargs)
 
 

@@ -3855,3 +3855,1737 @@ Traceback (most recent call last):
   File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 318, in __getitem__
     return qs._result_cache[0]
 IndexError: list index out of range
+Not Found: /robots.txt
+Not Found: /.env
+Not Found: /wp-content/
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Not Found: /static/content_images/retina-NextStep.png
+Not Found: /static/content_images/retina-NextStep.png
+Not Found: /static/content_images/retina-NextStep.png
+Not Found: /static/content_images/retina-NextStep.png
+Not Found: /static/content_images/retina-NextStep.png
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /robots.txt
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Internal Server Error: /courses/
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 42, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Not Found: /favicon.ico
+Internal Server Error: /courses/
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 42, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /courses/
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 42, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Not Found: /robots.txt
+Internal Server Error: /courses/
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 42, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /courses/
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 42, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Not Found: /ads.txt
+Internal Server Error: /courses/
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 42, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /courses/
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 42, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/contrib/sessions/backends/base.py", line 233, in _get_session
+    return self._session_cache
+AttributeError: 'SessionStore' object has no attribute '_session_cache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 219, in ensure_connection
+    self.connect()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 200, in connect
+    self.connection = self.get_new_connection(conn_params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/mysql/base.py", line 234, in get_new_connection
+    connection = Database.connect(**conn_params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/__init__.py", line 130, in Connect
+    return Connection(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/connections.py", line 185, in __init__
+    super().__init__(*args, **kwargs2)
+MySQLdb._exceptions.OperationalError: (1040, 'Too many connections')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 305, in render
+    match = condition.eval(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 889, in eval
+    return self.value.resolve(context, ignore_failures=True)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 671, in resolve
+    obj = self.var.resolve(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 796, in resolve
+    value = self._resolve_lookup(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 829, in _resolve_lookup
+    current = current[bit]
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 246, in inner
+    self._setup()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 382, in _setup
+    self._wrapped = self._setupfunc()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/contrib/auth/middleware.py", line 23, in <lambda>
+    request.user = SimpleLazyObject(lambda: get_user(request))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/contrib/auth/middleware.py", line 11, in get_user
+    request._cached_user = auth.get_user(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/contrib/auth/__init__.py", line 177, in get_user
+    user_id = _get_user_session_key(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/contrib/auth/__init__.py", line 60, in _get_user_session_key
+    return get_user_model()._meta.pk.to_python(request.session[SESSION_KEY])
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/contrib/sessions/backends/base.py", line 65, in __getitem__
+    return self._session[key]
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/contrib/sessions/backends/base.py", line 238, in _get_session
+    self._session_cache = self.load()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/contrib/sessions/backends/db.py", line 43, in load
+    s = self._get_session_from_db()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/contrib/sessions/backends/db.py", line 34, in _get_session_from_db
+    expire_date__gt=timezone.now()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/manager.py", line 85, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 431, in get
+    num = len(clone)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 262, in __len__
+    self._fetch_all()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/sql/compiler.py", line 1173, in execute_sql
+    cursor = self.connection.cursor()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 259, in cursor
+    return self._cursor()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 235, in _cursor
+    self.ensure_connection()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 219, in ensure_connection
+    self.connect()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 219, in ensure_connection
+    self.connect()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 200, in connect
+    self.connection = self.get_new_connection(conn_params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/mysql/base.py", line 234, in get_new_connection
+    connection = Database.connect(**conn_params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/__init__.py", line 130, in Connect
+    return Connection(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/connections.py", line 185, in __init__
+    super().__init__(*args, **kwargs2)
+django.db.utils.OperationalError: (1040, 'Too many connections')
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 219, in ensure_connection
+    self.connect()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 200, in connect
+    self.connection = self.get_new_connection(conn_params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/mysql/base.py", line 234, in get_new_connection
+    connection = Database.connect(**conn_params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/__init__.py", line 130, in Connect
+    return Connection(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/connections.py", line 185, in __init__
+    super().__init__(*args, **kwargs2)
+MySQLdb._exceptions.OperationalError: (1040, 'Too many connections')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 168, in render
+    len_values = len(values)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 262, in __len__
+    self._fetch_all()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 1324, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 51, in __iter__
+    results = compiler.execute_sql(chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/sql/compiler.py", line 1173, in execute_sql
+    cursor = self.connection.cursor()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 259, in cursor
+    return self._cursor()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 235, in _cursor
+    self.ensure_connection()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 219, in ensure_connection
+    self.connect()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/utils.py", line 90, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 219, in ensure_connection
+    self.connect()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/base/base.py", line 200, in connect
+    self.connection = self.get_new_connection(conn_params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/backends/mysql/base.py", line 234, in get_new_connection
+    connection = Database.connect(**conn_params)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/__init__.py", line 130, in Connect
+    return Connection(*args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/MySQLdb/connections.py", line 185, in __init__
+    super().__init__(*args, **kwargs2)
+django.db.utils.OperationalError: (1040, 'Too many connections')
+Not Found: /favicon.ico
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Not Found: /static/content_images/retina-NextStep.png
+Internal Server Error: /courses/
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 42, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Invalid HTTP_HOST header: 'mail.nextstepinfotech.com'. You may need to add 'mail.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Not Found: /favicon.ico
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 3, 'slug': 'course-content-of-net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 4, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 4, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 4, 'slug': 'course-content-of--net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Internal Server Error: /
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 33, in get
+    return render(request, self.template_name, {'courses': courses})
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/shortcuts.py", line 19, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/backends/django.py", line 61, in render
+    return self.template.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 170, in render
+    return self._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 150, in render
+    return compiled_parent._render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 162, in _render
+    return self.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/loader_tags.py", line 62, in render
+    result = block.nodelist.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 938, in render
+    bit = node.render_annotated(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/defaulttags.py", line 211, in render
+    nodelist.append(node.render_annotated(context))
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 905, in render_annotated
+    return self.render(context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 994, in render
+    return render_value_in_context(output, context)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/template/base.py", line 973, in render_value_in_context
+    value = str(value)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/utils/functional.py", line 140, in __text_cast
+    return func(*self.__args, **self.__kw)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/base.py", line 86, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/urls/resolvers.py", line 694, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'course_detail' with keyword arguments '{'id': 5, 'slug': 'course-content-of-dot-net-course-(c#-&-asp)'}' not found. 1 pattern(s) tried: ['course\\-detail/(?P<id>[0-9]+)/(?P<slug>[-a-zA-Z0-9_]+)/$']
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 4, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 4, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 4, 'slug': 'course-content-of--net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 4, 'slug': 'course-content-of--net-course4'}
+Absolute url  ;  {'id': 5, 'slug': 'course-content-of-dot-net-course-(c#-&-asp)'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 4, 'slug': 'course-content-of--net-course4'}
+Absolute url  ;  {'id': 5, 'slug': 'course-content-of-dot-net-course5'}
+Absolute url  ;  {'id': 6, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 7, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 4, 'slug': 'course-content-of--net-course4'}
+Absolute url  ;  {'id': 4, 'slug': 'course-content-of--net-course4'}
+Absolute url  ;  {'id': 5, 'slug': 'course-content-of-dot-net-course5'}
+Absolute url  ;  {'id': 5, 'slug': 'course-content-of-dot-net-course5'}
+Absolute url  ;  {'id': 6, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 6, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 7, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 7, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Internal Server Error: /course-detail/7/course-content-of-become-a-wordpress-developer/update/
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/contrib/auth/mixins.py", line 71, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/edit.py", line 189, in get
+    self.object = self.get_object()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/detail.py", line 52, in get_object
+    obj = queryset.get()
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 442, in get
+    num if not limit or num < limit else 'more than %s' % (limit - 1),
+course.models.Course.MultipleObjectsReturned: get() returned more than one Course -- it returned 2!
+Internal Server Error: /course-detail/7/course-content-of-become-a-wordpress-developer/
+Traceback (most recent call last):
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/exception.py", line 47, in inner
+    response = get_response(request)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/core/handlers/base.py", line 181, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 70, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/views/generic/base.py", line 98, in dispatch
+    return handler(request, *args, **kwargs)
+  File "/home2/httpnextstepinfo/NextStepProject/course/views.py", line 22, in get
+    course = Course.objects.filter(id=id).get(slug=slug)
+  File "/home2/httpnextstepinfo/virtualenv/NextStepProject/3.7/lib/python3.7/site-packages/django/db/models/query.py", line 437, in get
+    self.model._meta.object_name
+course.models.Course.DoesNotExist: Course matching query does not exist.
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 4, 'slug': 'course-content-of--net-course4'}
+Absolute url  ;  {'id': 5, 'slug': 'course-content-of-dot-net-course5'}
+Absolute url  ;  {'id': 6, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 7, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 4, 'slug': 'course-content-of--net-course4'}
+Absolute url  ;  {'id': 4, 'slug': 'course-content-of--net-course4'}
+Absolute url  ;  {'id': 5, 'slug': 'course-content-of-dot-net-course5'}
+Absolute url  ;  {'id': 5, 'slug': 'course-content-of-dot-net-course5'}
+Absolute url  ;  {'id': 6, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 6, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 7, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 7, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Absolute url  ;  {'id': 3, 'slug': 'course-content-of-net-course-c-sharp-and-asp'}
+Absolute url  ;  {'id': 4, 'slug': 'course-content-of--net-course4'}
+Absolute url  ;  {'id': 5, 'slug': 'course-content-of-dot-net-course5'}
+Absolute url  ;  {'id': 6, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 7, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 7, 'slug': 'course-content-of-become-a-wordpress-developer'}
+Absolute url  ;  {'id': 1, 'slug': 'course-content-of-modern-html-and-css'}
+Absolute url  ;  {'id': 2, 'slug': 'course-content-of-autocad-2d'}
+Invalid HTTP_HOST header: 'www.nextstepinfotech.com'. You may need to add 'www.nextstepinfotech.com' to ALLOWED_HOSTS.
+Bad Request: /
